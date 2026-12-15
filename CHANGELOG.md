@@ -1,3 +1,11 @@
+# 1.3.3
+
+- Updated package dependencies
+  - Bumped `fast-xml-parser` and `@aws-sdk/xml-builder` [#66](https://github.com/aws-geospatial/amazon-location-client-js/pull/66)
+  - Bumped `terser` from 5.39.0 to 5.51.4 [#68](https://github.com/aws-geospatial/amazon-location-client-js/pull/68)
+  - Resolved security vulnerabilities in dependencies [#57](https://github.com/aws-geospatial/amazon-location-client-js/pull/57), [#59](https://github.com/aws-geospatial/amazon-location-client-js/pull/59), [#60](https://github.com/aws-geospatial/amazon-location-client-js/pull/60), [#65](https://github.com/aws-geospatial/amazon-location-client-js/pull/65)
+  - Bumped several development dependencies, including `shell-quote`, `vite`, `vitest`, `source-map-js`, `cross-spawn` and `@babel/plugin-transform-modules-systemjs` [#53](https://github.com/aws-geospatial/amazon-location-client-js/pull/53), [#55](https://github.com/aws-geospatial/amazon-location-client-js/pull/55), [#58](https://github.com/aws-geospatial/amazon-location-client-js/pull/58), [#61](https://github.com/aws-geospatial/amazon-location-client-js/pull/61), [#62](https://github.com/aws-geospatial/amazon-location-client-js/pull/62), [#63](https://github.com/aws-geospatial/amazon-location-client-js/pull/63), [#64](https://github.com/aws-geospatial/amazon-location-client-js/pull/64), [#67](https://github.com/aws-geospatial/amazon-location-client-js/pull/67)
+
 # 1.3.2
 
 ### 🐞 Bug fixes
