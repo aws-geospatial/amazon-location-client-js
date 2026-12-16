@@ -1,14 +1,10 @@
-# 1.4.0
+# 1.3.4
 
 ### ✨ Features and improvements
 
 - Updated the AWS SDK for JavaScript clients (`@aws-sdk/client-geo-maps`, `client-geo-places`, `client-geo-routes`, `client-location` and `credential-providers`) to 3.1191.0, and `@aws/amazon-location-utilities-auth-helper` to 1.3.4 [#71](https://github.com/aws-geospatial/amazon-location-client-js/pull/71)
   - Fixes Places requests failing with a `/v2/v2/...` path when `GeoPlacesClient` is used with `@aws/amazon-location-for-maplibre-gl-geocoder` 2.0.7 or later
 - Bumped development dependencies `vite` and `semver` [#72](https://github.com/aws-geospatial/amazon-location-client-js/pull/72), [#73](https://github.com/aws-geospatial/amazon-location-client-js/pull/73)
-
-### ⚠️ Compatibility
-
-- The newer AWS SDK moved the `/v2` prefix from the Places endpoint into each operation's path. Libraries that bundle Places commands from an older AWS SDK, such as `@aws/amazon-location-for-maplibre-gl-geocoder` 2.0.6 and earlier, send requests without `/v2` when used with this version's `GeoPlacesClient`. Upgrade the geocoder to 2.0.7 or later, or pin this package to 1.3.3.
 
 # 1.3.3
 
